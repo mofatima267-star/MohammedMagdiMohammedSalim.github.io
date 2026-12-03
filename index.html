@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mohammed Magdi Portfolio</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: left-aligned editorial resume-site; sea-teal accent, sun-amber for dates and highlights */
+:root{--bg:#F3F6F7;--surface:#FFFFFF;--ink:#0D1B24;--muted:#52636D;--line:#D5DEE2;--accent:#0A7771;--sun:#B86E0A;
+--display:'Bricolage Grotesque','Segoe UI',system-ui,sans-serif;--body:'IBM Plex Sans','Segoe UI',system-ui,sans-serif;--mono:'IBM Plex Mono',ui-monospace,Consolas,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0B151B;--surface:#122029;--ink:#E8F0F3;--muted:#9AAEB8;--line:#243742;--accent:#3FC6BC;--sun:#E8A642;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0B151B;--surface:#122029;--ink:#E8F0F3;--muted:#9AAEB8;--line:#243742;--accent:#3FC6BC;--sun:#E8A642;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 var(--body);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
+p{margin:0}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:4px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+.label{font:500 13px/1 var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sun);margin-bottom:12px}
+h2{font-size:clamp(28px,5vw,40px);font-weight:800;margin-bottom:32px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:56px}
+nav strong{font:800 18px var(--display);white-space:nowrap}
+nav ul{display:flex;gap:20px;list-style:none;margin:0;padding:0;overflow-x:auto}
+nav li a{color:var(--muted);text-decoration:none;font-size:15px;font-weight:500;white-space:nowrap}
+nav li a:hover{color:var(--accent)}
+@media (max-width:640px){nav strong{display:none}}
+</style>
+<nav>
+<div class="wrap">
+<strong>M. Magdi</strong>
+<ul>
+<li><a href="#about">About</a></li>
+<li><a href="#experience">Experience</a></li>
+<li><a href="#projects">Projects</a></li>
+<li><a href="#skills">Skills</a></li>
+<li><a href="#credentials">Credentials</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</div>
+</nav>
+
+<style>
+header.hero{padding:48px 0 56px}
+.hero .wrap{display:grid;grid-template-columns:1fr;gap:32px;align-items:center}
+@media (min-width:800px){.hero .wrap{grid-template-columns:1.5fr 1fr;gap:56px}}
+.hero .role{font:500 14px/1.4 var(--mono);color:var(--sun);letter-spacing:.06em;text-transform:uppercase;margin-bottom:16px}
+.hero h1{font-size:clamp(40px,8vw,72px);font-weight:800;letter-spacing:-.02em}
+.hero h1 span{color:var(--accent)}
+.hero .lead{margin-top:20px;max-width:60ch;font-size:19px;color:var(--muted)}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{display:inline-block;padding:12px 20px;border-radius:8px;font:600 16px var(--body);text-decoration:none;border:2px solid var(--accent);cursor:pointer}
+.btn.primary{background:var(--accent);color:var(--bg)}
+.btn.ghost{background:transparent;color:var(--accent)}
+.btn:hover{filter:brightness(1.1)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:24px;font:400 14px var(--mono);color:var(--muted)}
+.photo{position:relative;max-width:340px;justify-self:start}
+@media (min-width:800px){.photo{justify-self:end}}
+.photo img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--line)}
+.photo::before{content:"";position:absolute;inset:14px -14px -14px 14px;border:2px solid var(--accent);border-radius:12px;z-index:-1}
+</style>
+<header class="hero" id="top">
+<div class="wrap">
+<div>
+<p class="role">IT Graduate &amp; Tech-Sales Specialist</p>
+<h1>Mohammed Magdi <span>Mohammed</span></h1>
+<p class="lead">I connect technology with business. Hands-on IT support, networking and digital marketing experience, and a fast learner who uses AI tools and careful research to solve problems independently.</p>
+<div class="cta">
+<a class="btn primary" href="#contact">Get in touch</a>
+<a class="btn ghost" href="#experience">See my experience</a>
+</div>
+<div class="meta"><span>Port Sudan, Sudan</span><span>Arabic · English</span></div>
+</div>
+<div class="photo"><img src="photo.jpg" alt="Portrait of Mohammed Magdi Mohammed in a white shirt and blue patterned tie" width="700" height="981"></div>
+</div>
+</header>
+
+<style>
+.about{display:grid;gap:24px}
+@media (min-width:800px){.about{grid-template-columns:1.4fr 1fr;gap:56px}}
+.about p+p{margin-top:16px}
+.facts{display:grid;gap:0;border:1px solid var(--line);border-radius:12px;background:var(--surface);overflow:hidden;align-self:start}
+.facts div{padding:16px 20px;border-bottom:1px solid var(--line)}
+.facts div:last-child{border-bottom:0}
+.facts b{display:block;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+</style>
+<section id="about">
+<div class="wrap">
+<p class="label">About</p>
+<h2>Practical IT, with a sales and marketing mind</h2>
+<div class="about">
+<div>
+<p>I graduated in Information Technology from Future University and have spent the last few years working across IT support, field network deployments and online marketing. That mix lets me explain technical work in business terms and keep users productive.</p>
+<p>My networking skills are foundational, and my strength is learning quickly. I research, test and use AI tools to get to a working answer without waiting to be told how. I am structured, adaptable and ready to help fast-paced teams from day one.</p>
+</div>
+<div class="facts">
+<div><b>Degree</b>B.Sc. Information Technology, Future University (2021–2025)</div>
+<div><b>Now</b>IT Support Engineer Intern at DAL Group</div>
+<div><b>Languages</b>Arabic (native), English (proficient)</div>
+</div>
+</div>
+</div>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:2px solid var(--line)}
+.tl li{position:relative;padding:0 0 36px 28px}
+.tl li:last-child{padding-bottom:0}
+.tl li::before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;border-radius:50%;background:var(--bg);border:3px solid var(--accent)}
+.tl li.now::before{background:var(--accent)}
+.tl time{display:block;font:500 13px var(--mono);color:var(--sun);letter-spacing:.04em;margin-bottom:6px}
+.tl h3{font-size:22px;font-weight:600}
+.tl .org{color:var(--muted);font-size:15px;margin:2px 0 10px}
+.tl p{max-width:72ch}
+.tl ul{margin:8px 0 0;padding-left:20px;max-width:72ch}
+.tl ul li{position:static;padding:0 0 6px;border:0}
+.tl ul li::before{display:none}
+.pill{display:inline-block;margin-left:8px;padding:2px 10px;border-radius:99px;font:500 12px var(--mono);background:var(--accent);color:var(--bg);vertical-align:middle}
+</style>
+<section id="experience">
+<div class="wrap">
+<p class="label">Experience</p>
+<h2>Where I have worked</h2>
+<ol class="tl">
+<li class="now">
+<time>Sep 2026 – Present</time>
+<h3>IT Support Engineer Intern <span class="pill">Current</span></h3>
+<p class="org">DAL Group · Port Sudan</p>
+<ul>
+<li>Set up, configure, maintain and upgrade desktops, laptops, operating systems and network equipment, and prepare workstations for new and existing staff.</li>
+<li>Give first- and second-line support for hardware, software and application problems, including RAM, hard drive and SSD upgrades.</li>
+<li>Join computers to the Windows Active Directory domain and troubleshoot accounts, permissions and authentication.</li>
+<li>Resolve connectivity, IP configuration, Wi-Fi and local network issues.</li>
+<li>Built an IT diagnostic and device health monitoring system that assesses computer health, tracks performance and produces detailed technical reports.</li>
+</ul>
+</li>
+<li>
+<time>Jun 2025 – Feb 2026</time>
+<h3>Social Media &amp; Content Creator</h3>
+<p class="org">Khutwa for Study Abroad · Cairo, Egypt</p>
+<p>Created viral video content and media strategies that grew page reach and followers, and ran targeted online marketing to attract new clients.</p>
+</li>
+<li>
+<time>Apr 2025 – Jun 2025</time>
+<h3>Online Marketing &amp; Sales Executive</h3>
+<p class="org">Digital Services Company · Egypt</p>
+<p>Managed digital payment subscriptions and customer support over Facebook and WhatsApp, designed social posts and ran targeted ad campaigns.</p>
+</li>
+<li>
+<time>May 2024 – Oct 2024</time>
+<h3>IT Support Intern</h3>
+<p class="org">Sea Ports Corporation Sudan · Port Sudan</p>
+<p>Assisted the IT team with hardware and network faults and kept daily system workflows running.</p>
+</li>
+<li>
+<time>Feb 2024 – Jul 2024</time>
+<h3>Sales &amp; Technical Support Executive</h3>
+<p class="org">Nile Technical Agency · Port Sudan</p>
+<p>Signed contracts with cafes and restaurants and field-tested Wi-Fiber deployments, including point-to-point line-of-sight analysis, antenna and switch configuration, and access point installation.</p>
+</li>
+<li>
+<time>Nov 2023 – Jan 2024</time>
+<h3>IT Support Intern</h3>
+<p class="org">Mahgoub Sons Group · Port Sudan</p>
+<p>Handled basic troubleshooting, fixed hardware and network faults and helped employees with daily tech issues.</p>
+</li>
+</ol>
+</div>
+</section>
+
+<style>
+.grid{display:grid;gap:20px}
+@media (min-width:760px){.grid.three{grid-template-columns:repeat(3,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card .tag{font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--sun)}
+.card h3{font-size:22px;font-weight:600}
+.card p{color:var(--muted);font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:8px}
+.chips span{font:400 12px var(--mono);padding:3px 9px;border:1px solid var(--line);border-radius:6px;color:var(--ink)}
+</style>
+<section id="projects">
+<div class="wrap">
+<p class="label">Projects</p>
+<h2>Tools I have built</h2>
+<div class="grid three">
+<article class="card">
+<span class="tag">IT operations</span>
+<h3>Device Health Monitor</h3>
+<p>A diagnostic system built at DAL Group that checks computer health, spots hardware and software faults, tracks performance and generates technical reports.</p>
+<div class="chips"><span>Diagnostics</span><span>Reporting</span><span>Windows</span></div>
+</article>
+<article class="card">
+<span class="tag">Independent project</span>
+<h3>MO IT Support Toolkit</h3>
+<p>A portable Windows IT support suite that puts a technician's everyday tools in one place.</p>
+<div class="chips"><span>Windows</span><span>IT support</span></div>
+</article>
+<article class="card">
+<span class="tag">Networking</span>
+<h3>WiFiMo</h3>
+<p>A Python tool for Windows that manages Wi-Fi and integrates with the TP-Link Archer C50 (EU) V6 router.</p>
+<div class="chips"><span>Python</span><span>Wi-Fi</span><span>TP-Link</span></div>
+</article>
+</div>
+</div>
+</section>
+
+<style>
+.skills{display:grid;gap:20px}
+@media (min-width:760px){.skills{grid-template-columns:repeat(2,1fr)}}
+.skills .card h3{font-size:19px}
+.skills .chips{margin-top:0;padding-top:0}
+.skills .chips span{background:var(--bg)}
+</style>
+<section id="skills">
+<div class="wrap">
+<p class="label">Skills</p>
+<h2>What I bring</h2>
+<div class="skills">
+<div class="card"><h3>IT support and systems</h3><div class="chips"><span>Help desk</span><span>Desktop support</span><span>Remote support</span><span>Active Directory</span><span>Windows</span><span>Hardware diagnostics</span><span>Hardware upgrades</span><span>Desktop deployment</span><span>Virtualization</span><span>System administration</span><span>IT documentation</span><span>Microsoft Outlook</span></div></div>
+<div class="card"><h3>Networking and security</h3><div class="chips"><span>LAN/WAN</span><span>Network configuration</span><span>Network administration</span><span>Cybersecurity fundamentals</span><span>Security protocols</span><span>IT compliance</span><span>OSINT</span></div></div>
+<div class="card"><h3>Development and data</h3><div class="chips"><span>Python</span><span>Flutter</span><span>SQL</span><span>Business intelligence</span><span>AI tools</span><span>Technical research</span></div></div>
+<div class="card"><h3>Marketing and sales</h3><div class="chips"><span>Digital marketing</span><span>Facebook Ads</span><span>Social media management</span><span>Content creation</span><span>Copywriting</span><span>Canva</span><span>Campaign analytics</span><span>E-commerce</span><span>Online sales</span></div></div>
+</div>
+</div>
+</section>
+
+<style>
+.cred{display:grid;gap:12px;list-style:none;margin:0;padding:0}
+@media (min-width:760px){.cred{grid-template-columns:repeat(2,1fr)}}
+.cred li{background:var(--surface);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:8px;padding:14px 18px}
+.cred b{display:block;font-weight:600}
+.cred span{color:var(--muted);font-size:15px}
+.edu{margin-bottom:32px;padding:24px;border-radius:12px;background:var(--surface);border:1px solid var(--line);display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;align-items:baseline}
+.edu h3{font-size:22px;font-weight:600}
+.edu time{font:500 13px var(--mono);color:var(--sun)}
+</style>
+<section id="credentials">
+<div class="wrap">
+<p class="label">Education &amp; credentials</p>
+<h2>Learning that backs the work</h2>
+<div class="edu">
+<div><h3>B.Sc. Information Technology</h3><span style="color:var(--muted)">Future University</span></div>
+<time>Jul 2021 – Dec 2025</time>
+</div>
+<ul class="cred">
+<li><b>CCNA Enterprise and Infrastructure</b><span>Network Plus</span></li>
+<li><b>McKinsey Forward Program</b><span>McKinsey &amp; Company</span></li>
+<li><b>Mini MBA</b><span>Udemy</span></li>
+<li><b>Business Intelligence &amp; Artificial Intelligence</b><span>Training with Dr. Qasim Salah</span></li>
+<li><b>We Rise Program: Entrepreneurship &amp; Innovation</b><span>UN Women, UNDP and the European Union</span></li>
+<li><b>Occupational Health and Safety</b><span>Suez University</span></li>
+<li><b>HP LIFE: Social Media Marketing</b><span>HP Foundation</span></li>
+<li><b>HP LIFE: Target Audience</b><span>HP Foundation</span></li>
+<li><b>E-Commerce Fundamentals</b><span>Digital Business Academy</span></li>
+<li><b>Advanced English Preparation (IELTS)</b><span>Language Training Center</span></li>
+<li><b>Gate of Success Certificate</b><span>Soft Skills Development Center</span></li>
+<li><b>First Aid Course</b><span>Certified</span></li>
+</ul>
+</div>
+</section>
+
+<style>
+.contact{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:32px 24px}
+@media (min-width:700px){.contact{padding:48px}}
+.contact h2{margin-bottom:12px}
+.contact .lead{color:var(--muted);max-width:56ch;margin-bottom:28px}
+.rows{display:grid;gap:12px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:8px 16px;padding:14px 0;border-top:1px solid var(--line)}
+.row b{flex:0 0 90px;font:500 12px var(--mono);letter-spacing:.08em;text-transform:uppercase;color:var(--muted)}
+.row .val{flex:1 1 220px;font:500 16px var(--mono);overflow-wrap:anywhere;direction:ltr}
+.copy{font:600 14px var(--body);padding:8px 14px;border-radius:8px;border:2px solid var(--accent);background:transparent;color:var(--accent);cursor:pointer}
+.copy:hover{background:var(--accent);color:var(--bg)}
+footer{padding:32px 0 48px;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 24px}
+</style>
+<section id="contact">
+<div class="wrap">
+<div class="contact">
+<p class="label">Contact</p>
+<h2>Let's work together</h2>
+<p class="lead">I am open to IT support, technical sales and digital marketing roles, and to freelance projects. Send a message and I will reply.</p>
+<div class="rows">
+<div class="row"><b>Email</b><a class="val" href="mailto:mohafatima267@gmail.com">mohafatima267@gmail.com</a><button class="copy" type="button" data-copy="mohafatima267@gmail.com">Copy</button></div>
+<div class="row"><b>Phone</b><span class="val">+249 128 966 092</span><button class="copy" type="button" data-copy="+249128966092">Copy</button></div>
+<div class="row"><b>Location</b><span class="val">Port Sudan, Sudan</span></div>
+</div>
+</div>
+</div>
+</section>
+
+<footer>
+<div class="wrap">
+<span>© 2026 Mohammed Magdi Mohammed</span>
+<span>Designed and developed by Mohammed Magdi Mohammed</span>
+</div>
+</footer>
+
+<script>
+document.querySelectorAll('.copy').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    var t=btn.getAttribute('data-copy');
+    var done=function(){var o=btn.textContent;btn.textContent='Copied';setTimeout(function(){btn.textContent=o},1500)};
+    try{navigator.clipboard.writeText(t).then(done,function(){btn.textContent=t})}catch(e){btn.textContent=t}
+  });
+});
+</script>
+</body>
+</html>
